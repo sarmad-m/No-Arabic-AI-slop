@@ -1,0 +1,14 @@
+interface:
+  display_name: No Arabic AI Slop
+  short_description: كتابة عربية طبيعية تحفظ صوت الكاتب وتزيل الحشو
+  default_prompt: استخدم $no-arabic-ai-slop لتحرير النص التالي مع الحفاظ على صوتي
+    وتفاصيله.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
