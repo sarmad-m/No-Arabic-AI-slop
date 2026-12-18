@@ -1,0 +1,1 @@
+Translate to Arabic: "RAG lets an LLM answer questions using your own documents. Instead of retraining the model, the system searches your files, finds the relevant passages, and gives them to the model as context. This makes answers more accurate and easier to verify, but it depends on the quality of your documents."
