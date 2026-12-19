@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+eval/runs/
+eval/report.md
+eval/blind_review.csv

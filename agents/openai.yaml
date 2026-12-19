@@ -1,8 +1,7 @@
 interface:
-  display_name: No Arabic AI Slop
-  short_description: كتابة عربية طبيعية تحفظ صوت الكاتب وتزيل الحشو
-  default_prompt: استخدم $no-arabic-ai-slop لتحرير النص التالي مع الحفاظ على صوتي
-    وتفاصيله.
+  display_name: Arabic No-Slop Writer
+  short_description: كتابة عربية طبيعية تحفظ صوت الكاتب وتزيل الحشو والأنماط الآلية
+  default_prompt: استخدم $arabic-no-slop-writer لتحرير النص التالي مع الحفاظ على صوتي وتفاصيله.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
